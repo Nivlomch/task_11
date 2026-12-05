@@ -1,0 +1,16 @@
+name: app
+description: "Корневое приложение монорепозитория"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  api_client:
+    path: ../packages/api_client
+  ui_kit:
+    path: ../packages/ui_kit
+  core_utils:
+    path: ../packages/core_utils

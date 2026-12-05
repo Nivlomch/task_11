@@ -1,0 +1,6 @@
+name: core_utils
+description: "Локальный пакет core_utils для монорепозитория"
+version: 0.0.1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"

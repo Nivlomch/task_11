@@ -1,0 +1,7 @@
+name: monorepo
+packages:
+  - app
+  - packages/*
+scripts:
+  test:
+    exec: flutter test

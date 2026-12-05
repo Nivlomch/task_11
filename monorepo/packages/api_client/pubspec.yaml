@@ -1,0 +1,6 @@
+name: api_client
+description: "Локальный пакет api_client для монорепозитория"
+version: 0.0.1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
