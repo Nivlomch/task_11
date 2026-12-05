@@ -1,0 +1,6 @@
+name: my_math
+description: "Простой математический пакет для практической работы"
+version: 0.0.1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
